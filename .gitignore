@@ -1,0 +1,36 @@
+# Private configuration
+.env
+.env.*
+!.env.example
+audit-input.yaml
+
+# Playwright CLI state and run evidence
+.playwright-cli/
+.playwright/
+runs/
+screenshots/
+videos/
+traces/
+trace.zip
+trace-*.zip
+*.trace
+*.har
+*.webm
+*.mp4
+playwright-report/
+test-results/
+
+# Browser/session data and temporary files
+sessions/
+storage-state/
+auth/
+*.storage.json
+*.session
+*.log
+*.tmp
+*.temp
+
+# Agent and OS local state
+.claude/
+.DS_Store
+Thumbs.db

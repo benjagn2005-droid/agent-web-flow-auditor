@@ -1,0 +1,33 @@
+url: "https://example.com"
+
+objective: >
+  Describe the user-visible outcome the agent should attempt to complete.
+
+success_criteria:
+  - "Observable condition 1"
+  - "Observable condition 2"
+
+credentials:
+  username_env: "AUDIT_USERNAME"
+  password_env: "AUDIT_PASSWORD"
+
+allow_final_submission: false
+
+allowed_actions:
+  - "navigate"
+  - "click"
+  - "type"
+  - "select"
+  - "scroll"
+  - "submit_when_explicitly_allowed"
+
+forbidden_actions:
+  - "bypass_authentication"
+  - "bypass_captcha_or_other_security_controls"
+  - "use_devtools_or_code_to_force_success"
+  - "modify_browser_storage_or_network_traffic"
+  - "modify_application_data_outside_the_requested_flow"
+
+notes: >
+  Add only the context necessary to understand the authorized flow. Do not put
+  credentials, personal data, private URLs, or local machine paths here.
